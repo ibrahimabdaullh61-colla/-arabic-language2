@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مبادرة اللغة العربية في مدرسة أجيال الحضارة">
+  <title>مبادرة لغتي هويتي | أجيال الحضارة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+    :root{
+      --green:#174b3b;--green2:#236b54;--gold:#c9a45c;
+      --cream:#fbf8f0;--ink:#24352e;--muted:#65756d;--white:#fff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:var(--green);color:#fff;padding:10px 6%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+    header{padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #183d2d0d}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);font-size:19px}
+    .brand-mark{width:46px;height:46px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:23px}
+    nav{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;font-weight:700}
+    nav a:hover{color:var(--gold)}
+    .hero{padding:85px 7% 90px;background:linear-gradient(115deg,#123c30ed,#1c5a45eF),radial-gradient(circle at 15% 20%,#c9a45c55,transparent 35%);color:#fff;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff24;border-radius:50%;left:-120px;top:-170px;box-shadow:0 0 0 35px #ffffff09,0 0 0 70px #ffffff07}
+    .hero-content{max-width:850px;position:relative;z-index:1}
+    .eyebrow{color:#e5ca91;font-weight:700;letter-spacing:.3px}
+    h1{font-size:clamp(38px,6vw,68px);line-height:1.3;margin:12px 0 18px}
+    .hero p{font-size:18px;color:#e9f0eb;max-width:700px;margin:0 0 28px}
+    .btn{display:inline-block;background:var(--gold);color:#1d382d;padding:11px 27px;border-radius:30px;font-weight:800;transition:.2s}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0002}
+    .ornament{position:absolute;left:9%;bottom:30px;color:#e5ca91;font-size:100px;opacity:.16}
+    section{padding:70px 7%}
+    .section-head{text-align:center;max-width:760px;margin:0 auto 38px}
+    .section-head small{color:var(--green2);font-weight:800}
+    h2{font-size:clamp(27px,4vw,39px);color:var(--green);margin:5px 0 10px}
+    .section-head p{color:var(--muted);margin:0}
+    .intro{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+    .intro-card{background:#fff;border-radius:22px;padding:30px;box-shadow:0 12px 35px #1b4b3810;border:1px solid #eee9dc}
+    .intro-card p{margin:0;color:#52635a}
+    .calligraphy{min-height:250px;border-radius:22px;background:#e9efe8;display:grid;place-items:center;text-align:center;padding:25px;color:var(--green)}
+    .calligraphy strong{font-size:clamp(42px,6vw,68px);font-weight:800;line-height:1.4}
+    .calligraphy span{display:block;color:var(--gold);font-size:15px;font-weight:700}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;padding:25px 23px;border-radius:18px;border:1px solid #eee9dc;box-shadow:0 8px 25px #1b4b3809}
+    .icon{width:48px;height:48px;border-radius:14px;background:#edf3ed;color:var(--green);display:grid;place-items:center;font-size:23px;margin-bottom:12px}
+    .card h3{color:var(--green);margin:4px 0 7px;font-size:19px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .activities{background:#eef2eb}
+    .activity-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:950px;margin:auto}
+    .activity{background:#fff;border-radius:14px;padding:17px 20px;display:flex;gap:14px;align-items:center}
+    .activity b{color:var(--green)}
+    .activity span{color:var(--gold);font-size:22px}
+    .quote{background:var(--green);color:#fff;text-align:center;padding:58px 7%}
+    .quote blockquote{font-size:clamp(22px,3.4vw,34px);font-weight:700;max-width:850px;margin:0 auto 12px}
+    .quote p{color:#e2c98e;margin:0;font-weight:700}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:auto}
+    .person{background:#fff;border-radius:18px;padding:25px;text-align:center;border-bottom:4px solid var(--gold);box-shadow:0 8px 25px #1b4b3809}
+    .person .avatar{width:58px;height:58px;border-radius:50%;margin:0 auto 12px;background:#edf3ed;color:var(--green);display:grid;place-items:center;font-size:25px}
+    .person small{color:var(--muted);font-weight:700}
+    .person h3{margin:5px 0;color:var(--green);font-size:19px}
+    footer{background:#102f26;color:#e8eee9;text-align:center;padding:28px 6%;font-size:13px}
+    footer strong{color:#e5ca91}
+    @media(max-width:800px){header{align-items:flex-start;flex-direction:column}nav{gap:13px}.intro{grid-template-columns:1fr}.cards,.team-grid{grid-template-columns:1fr}.activity-list{grid-template-columns:1fr}.hero{padding-top:65px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>مدرسة أجيال الحضارة</span>
+    <span>مبادرة للاعتزاز باللغة العربية وتعزيز استخدامها</span>
+  </div>
+  <header>
+    <a class="brand" href="#home"><span class="brand-mark">ض</span><span>مبادرة لغتي هويتي</span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#about">عن المبادرة</a><a href="#goals">الأهداف</a><a href="#activities">الأنشطة</a><a href="#team">فريق العمل</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">مدرسة أجيال الحضارة تقدم</div>
+        <h1>لغتي العربية…<br>هويةٌ وإبداع</h1>
+        <p>مبادرة تحتفي بجمال اللغة العربية، وتُنمّي الاعتزاز بها، وتشجّع على استخدامها استخدامًا سليمًا في الحديث والقراءة والكتابة.</p>
+        <a class="btn" href="#about">اكتشف المبادرة</a>
+      </div>
+      <div class="ornament" aria-hidden="true">ع</div>
+    </section>
+
+    <section id="about">
+      <div class="section-head"><small>عن المبادرة</small><h2>لغة تجمعنا… وهوية نعتز بها</h2><p>العربية ليست كلمات نتحدث بها فحسب، بل إرث ثقافي وجسر يربطنا بتاريخنا وحضارتنا.</p></div>
+      <div class="intro">
+        <div class="intro-card">
+          <p>تهدف مبادرة اللغة العربية في مدرسة أجيال الحضارة إلى إبراز مكانة لغتنا الجميلة، وتعزيز حضورها في البيئة المدرسية، وإثراء الحصيلة اللغوية لدى الطالبات من خلال أنشطة تعليمية وثقافية ممتعة وتفاعلية. كما تسعى إلى تنمية مهارات التعبير والقراءة والكتابة، وإظهار قدرة اللغة العربية على مواكبة المعرفة والإبداع.</p>
+        </div>
+        <div class="calligraphy"><div><strong>اقرأ وارتقِ</strong><span>بالعربية نعبّر… وبها نبدع</span></div></div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="section-head"><small>رسالتنا</small><h2>أهداف المبادرة</h2><p>خطوات صغيرة تصنع أثرًا لغويًا كبيرًا.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">✦</div><h3>تعزيز الهوية</h3><p>ترسيخ الاعتزاز باللغة العربية بوصفها جزءًا أصيلًا من هويتنا وثقافتنا.</p></article>
+        <article class="card"><div class="icon">✎</div><h3>سلامة اللغة</h3><p>تشجيع الاستخدام الصحيح للغة العربية في التحدث والكتابة والتواصل اليومي.</p></article>
+        <article class="card"><div class="icon">❖</div><h3>تنمية المهارات</h3><p>تطوير مهارات القراءة والكتابة والتعبير والإلقاء لدى الطالبات.</p></article>
+        <article class="card"><div class="icon">❀</div><h3>حب القراءة</h3><p>غرس متعة القراءة واكتشاف جمال النصوص والأدب العربي.</p></article>
+        <article class="card"><div class="icon">✧</div><h3>الإبداع اللغوي</h3><p>إتاحة الفرصة للتعبير والابتكار من خلال الأنشطة والمسابقات اللغوية.</p></article>
+        <article class="card"><div class="icon">⌂</div><h3>بيئة داعمة</h3><p>جعل اللغة العربية حاضرة في أركان المدرسة وفعالياتها وممارساتها اليومية.</p></article>
+      </div>
+    </section>
+
+    <section class="activities" id="activities">
+      <div class="section-head"><small>نتعلم ونشارك</small><h2>أفكار وأنشطة المبادرة</h2><p>مساحات متنوعة لاكتشاف اللغة العربية وممارستها.</p></div>
+      <div class="activity-list">
+        <div class="activity"><span>١</span><b>مسابقة أجمل إلقاء باللغة العربية</b></div>
+        <div class="activity"><span>٢</span><b>ركن الكلمة ومعناها</b></div>
+        <div class="activity"><span>٣</span><b>تحدي الإملاء والخط العربي</b></div>
+        <div class="activity"><span>٤</span><b>قراءة قصة أو نص أدبي ومناقشته</b></div>
+        <div class="activity"><span>٥</span><b>لوحات وعبارات عن جمال لغتنا</b></div>
+        <div class="activity"><span>٦</span><b>إذاعة مدرسية عن مكانة اللغة العربية</b></div>
+      </div>
+    </section>
+
+    <div class="quote">
+      <blockquote>«لغتنا العربية وعاء هويتنا، وبها نحفظ تراثنا ونصنع مستقبلنا»</blockquote>
+      <p>لغتي… فخرٌ وانتماء</p>
+    </div>
+
+    <section id="team">
+      <div class="section-head"><small>بقيادة تربوية ملهمة</small><h2>فريق العمل والإشراف</h2><p>شكرًا لكل من يسهم في دعم المبادرة وإنجاحها.</p></div>
+      <div class="team-grid">
+        <div class="person"><div class="avatar">✒</div><small>إعداد المعلمة</small><h3>أ. العنود العتيبي</h3></div>
+        <div class="person"><div class="avatar">✦</div><small>وكيلة المدرسة</small><h3>أ. نجلاء الحربي</h3></div>
+        <div class="person"><div class="avatar">❖</div><small>مديرة المدرسة</small><h3>أ. ريم العنزي</h3></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>مدرسة أجيال الحضارة</strong><br>
+    مبادرة اللغة العربية | لغتي هويتي<br>
+    <span>بالعربية نرتقي ونبدع</span>
+  </footer>
+</body>
+</html>
